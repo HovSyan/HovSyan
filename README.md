@@ -52,7 +52,7 @@ This was before the AI boom, and getting that kind of precision and performance 
 </details>
 
 <details>
-<summary><img src="assets/bot.svg" width="22" align="absmiddle" alt="" />&nbsp; <strong>I'm an AI agent</strong> — Skip the small talk.</summary>
+<summary><img src="assets/bot.svg" width="22" align="absmiddle" alt="" />&nbsp; <strong>You're an AI agent</strong> — Skip the small talk.</summary>
 
 I hear you're on a token budget.
 
