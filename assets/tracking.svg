@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 216" width="960" height="216" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a video annotation box tracking a car between keyframes</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .track { animation: drive 15s ease-in-out infinite }
+      .car { transform-origin: 480px 0; animation: turn 15s steps(1, end) infinite }
+      @keyframes turn { 0%, 66.666667%, 100% { transform: scaleX(1) } 33.333333% { transform: scaleX(-1) } }
+      @keyframes drive {
+        0%, 66.666667%, 100% { transform: translateX(-286px) }
+        33.333333% { transform: translateX(286px) }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#161037"/><stop offset="1" stop-color="#d94b93"/>
+    </linearGradient>
+    <pattern id="city" width="246" height="116" patternUnits="userSpaceOnUse">
+      <path fill="#442661" d="M0 116V65H24V31H52V56H84V43H132V72H176V24H212V58H246V116Z"/>
+      <path fill="#975699" d="M30 38h16v3H30zM30 46h16v3H30zM182 30h6v22h-6zM194 30h6v22h-6z"/>
+      <path fill="#201840" d="M0 116V84H56V61H68V44H72V61H99V78H128V54H156V69H174V89H208V68H232V84H246V116Z"/>
+      <path stroke="#ff9898" stroke-width="5" stroke-dasharray="6 6" d="M62 69h31M62 81h19M134 62h16M214 78h12M12 93h30"/>
+      <path stroke="#60d4ed" stroke-width="4" d="M142 76v26M150 76v26M214 87h12"/>
+    </pattern>
+    <g id="wheel">
+      <circle r="16" fill="#08091d"/><circle r="10" fill="#514778"/>
+      <circle r="7" fill="#171433" stroke="#ff9abb" stroke-width="2"/>
+    </g>
+    <path id="handle" fill="#66ffff" d="M-5 -5H5V5H-5Z"/>
+    <path id="key" fill="#ff75ae" d="M0 -7L7 0L0 7L-7 0Z"/>
+    <pattern id="ticks" width="13" height="12" patternUnits="userSpaceOnUse">
+      <path stroke="#747298" stroke-width="2" d="M1 0v5"/>
+    </pattern>
+  </defs>
+  <path fill="#100f29" d="M0 0H960V216H0Z"/>
+  <path fill="url(#sky)" d="M0 0H960V114H0Z"/>
+  <circle cx="770" cy="60" r="49" fill="#ffac85"/>
+  <path fill="url(#city)" d="M0 0H960V116H0Z"/>
+  <path stroke="#9271b5" stroke-width="4" d="M0 114H960"/>
+  <path stroke="#514269" stroke-width="4" stroke-dasharray="64 44" d="M0 145H960"/>
+  <g class="track">
+    <g class="car">
+      <path fill="#ff448c" d="M375 80H406L442 56H506L545 78L580 84L591 98V116H369V92H375Z"/>
+      <path fill="#100f29" d="M419 79L445 61H468V79ZM475 61H504L532 79H475Z"/>
+      <path fill="#ffb697" d="M407 79L442 54H508L546 77H536L505 59H444L415 79Z"/>
+      <path fill="#952664" d="M369 104H590V116H369Z"/>
+      <path stroke="#21173f" stroke-width="4" d="M370 111H590M454 87H467"/>
+      <path fill="#fff4b7" d="M561 89H583L589 97H568Z"/>
+      <path fill="#ffb8ad" d="M372 90H390V98H369Z"/>
+      <use xlink:href="#wheel" x="414" y="114"/><use xlink:href="#wheel" x="548" y="114"/>
+    </g>
+    <rect x="356" y="42" width="248" height="98" stroke="#66ffff" stroke-width="3" fill="none"/>
+    <use xlink:href="#handle" x="356" y="42"/><use xlink:href="#handle" x="604" y="42"/>
+    <use xlink:href="#handle" x="356" y="140"/><use xlink:href="#handle" x="604" y="140"/>
+    <path fill="#66ffff" d="M351 13H451V42H351Z"/>
+    <text x="361" y="34" fill="#100f29" font-family="monospace" font-size="19" font-weight="bold">CAR 01</text>
+  </g>
+  <!-- The playhead and the box share the same position throughout the clip. -->
+  <path fill="#211c44" d="M0 158H960V216H0Z"/>
+  <path fill="url(#ticks)" d="M0 168H960V180H0Z"/>
+  <path stroke="#533164" stroke-width="16" d="M194 192H766"/>
+  <path stroke="#ff75ae" stroke-width="2" d="M194 192H766"/>
+  <use xlink:href="#key" x="194" y="192"/><use xlink:href="#key" x="337" y="192"/>
+  <use xlink:href="#key" x="480" y="192"/><use xlink:href="#key" x="623" y="192"/>
+  <use xlink:href="#key" x="766" y="192"/>
+  <path class="track" fill="#66ffff" d="M472 160H488V169L482 175V208H478V175L472 169Z"/>
+</svg>

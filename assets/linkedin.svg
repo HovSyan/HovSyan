@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="32" viewBox="0 0 126 32">
+  <path fill="#171433" d="M0 0H126V24L118 32H0Z"/>
+  <path fill="#ff498e" d="M0 0H4V32H0Z"/>
+  <text x="15" y="21" font-family="Courier New,monospace" font-size="15" font-weight="bold" fill="#6ffaff">LinkedIn</text>
+  <path stroke="#6ffaff" stroke-width="2" fill="none" d="M97 21L107 11M98 11H107V20"/>
+</svg>
